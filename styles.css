@@ -1,0 +1,64 @@
+/* Основні налаштування */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle at center, #1a1a2e 0%, #0f0f1a 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header та Навігація */
+header {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid #00f2fe; /* Яскрава межа */
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0, 242, 254, 0.3);
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00f2fe;
+    text-shadow: 0 0 10px #00f2fe;
+}
+
+/* Контент */
+main {
+    flex: 1;
+    padding: 40px;
+    max-width: 800px;
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-left: 4px solid #7000ff; /* Акцентна межа */
+    border-radius: 8px;
+    backdrop-filter: blur(5px);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 20px;
+    border: 1px solid #444;
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    text-align: center;
+    background: #0a0a12;
+    border-top: 1px solid rgba(0, 242, 254, 0.2);
+    font-size: 0.9em;
+}
